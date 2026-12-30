@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="162" viewBox="0 0 860 162" fill="none" role="img" aria-label="Featured project: Deteksi-Gestur-Tangan-ke-Suara, real-time hand gesture recognition in Python using OpenCV and MediaPipe">
+  <title>Deteksi-Gestur-Tangan-ke-Suara</title>
+  <style>
+    .tip {
+      animation: tipCycle 4.5s ease-in-out infinite;
+    }
+    .tip-0 { animation-delay: 0s; }
+    .tip-1 { animation-delay: 0.9s; }
+    .tip-2 { animation-delay: 1.8s; }
+    .tip-3 { animation-delay: 2.7s; }
+    .tip-4 { animation-delay: 3.6s; }
+    @keyframes tipCycle {
+      0%, 100% { r: 3.6px; opacity: 0.55; }
+      18% { r: 5.8px; opacity: 1; }
+      38% { r: 3.6px; opacity: 0.55; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tip { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="161" rx="8" fill="#141820" stroke="#2A313D" stroke-width="1"/>
+
+  <!-- Left editorial copy -->
+  <text x="32" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FF7847">01 / Featured project</text>
+  <text x="32" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" font-style="italic" fill="#F2F2F0">Deteksi-Gestur-Tangan-ke-Suara</text>
+  <text x="32" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#B3BAC6">Real-time hand gesture recognition built in Python with OpenCV and MediaPipe.</text>
+  <text x="32" y="116" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#B3BAC6">Speaks recognized gestures aloud in Indonesian using gTTS and Pygame.</text>
+  <text x="32" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8E97A6">Python  ·  OpenCV  ·  MediaPipe  ·  gTTS  ·  1 star</text>
+
+  <!-- Subtle vertical divider -->
+  <line x1="600" y1="22" x2="600" y2="140" stroke="#2A313D" stroke-width="1"/>
+
+  <!-- Right authentic 21-point MediaPipe hand landmark diagram -->
+  <g transform="translate(616, 12)">
+    <line x1="118" y1="126" x2="94" y2="114" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="94" y1="114" x2="76" y2="98" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="76" y1="98" x2="64" y2="80" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="64" y1="80" x2="54" y2="62" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="118" y1="126" x2="96" y2="76" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="96" y1="76" x2="88" y2="52" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="88" y1="52" x2="82" y2="34" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="82" y1="34" x2="78" y2="18" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="118" y1="126" x2="116" y2="70" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="116" y1="70" x2="116" y2="44" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="116" y1="44" x2="116" y2="26" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="116" y1="26" x2="116" y2="10" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="118" y1="126" x2="136" y2="76" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="136" y1="76" x2="144" y2="54" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="144" y1="54" x2="150" y2="38" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="150" y1="38" x2="155" y2="24" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="118" y1="126" x2="152" y2="90" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="152" y1="90" x2="166" y2="74" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="166" y1="74" x2="176" y2="62" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="176" y1="62" x2="184" y2="50" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="96" y1="76" x2="116" y2="70" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="116" y1="70" x2="136" y2="76" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="136" y1="76" x2="152" y2="90" stroke="#3E4756" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="118" cy="126" r="2.6" fill="#6E7787"/>
+<circle cx="94" cy="114" r="2.6" fill="#6E7787"/>
+<circle cx="76" cy="98" r="2.6" fill="#6E7787"/>
+<circle cx="64" cy="80" r="2.6" fill="#6E7787"/>
+<circle cx="96" cy="76" r="2.6" fill="#6E7787"/>
+<circle cx="88" cy="52" r="2.6" fill="#6E7787"/>
+<circle cx="82" cy="34" r="2.6" fill="#6E7787"/>
+<circle cx="116" cy="70" r="2.6" fill="#6E7787"/>
+<circle cx="116" cy="44" r="2.6" fill="#6E7787"/>
+<circle cx="116" cy="26" r="2.6" fill="#6E7787"/>
+<circle cx="136" cy="76" r="2.6" fill="#6E7787"/>
+<circle cx="144" cy="54" r="2.6" fill="#6E7787"/>
+<circle cx="150" cy="38" r="2.6" fill="#6E7787"/>
+<circle cx="152" cy="90" r="2.6" fill="#6E7787"/>
+<circle cx="166" cy="74" r="2.6" fill="#6E7787"/>
+<circle cx="176" cy="62" r="2.6" fill="#6E7787"/>
+    <circle cx="54" cy="62" r="4.2" fill="#FF6A33" class="tip tip-0"/>
+<circle cx="78" cy="18" r="4.2" fill="#FF6A33" class="tip tip-1"/>
+<circle cx="116" cy="10" r="4.2" fill="#FF6A33" class="tip tip-2"/>
+<circle cx="155" cy="24" r="4.2" fill="#FF6A33" class="tip tip-3"/>
+<circle cx="184" cy="50" r="4.2" fill="#FF6A33" class="tip tip-4"/>
+    <text x="200" y="132" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8E97A6">21 landmarks</text>
+  </g>
+</svg>
