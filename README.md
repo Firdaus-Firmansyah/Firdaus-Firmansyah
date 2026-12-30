@@ -26,7 +26,7 @@ Building an interactive 3D virtual campus for Universitas Muhammadiyah Prof. DR.
 
 | Repository | What it does | Stack |
 | :--- | :--- | :--- |
-| [MedCrypt-Vault](https://github.com/Firdaus-Firmansyah/MedCrypt-Vault) | Healthcare record vault web interface with structured encryption workflows. | TypeScript |
+| [MedCrypt-Vault](https://github.com/Firdaus-Firmansyah/MedCrypt-Vault) | Medical EHR compression and frequency-domain steganography workstation. | TypeScript |
 | [interactive-virtual-photobooth-ui](https://github.com/Firdaus-Firmansyah/interactive-virtual-photobooth-ui) | Browser photobooth with live camera framing and custom UI controls. | TypeScript |
 | [personal-finance-tracker](https://github.com/Firdaus-Firmansyah/personal-finance-tracker) | Personal income and expense tracker styled in 3D Claymorphism with localStorage sync. | HTML, CSS, JS |
 
