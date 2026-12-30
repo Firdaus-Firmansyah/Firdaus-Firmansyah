@@ -10,7 +10,7 @@
 
 ### Currently building
 
-Building an interactive 3D virtual campus for Universitas Muhammadiyah Prof. DR. HAMKA in Roblox Studio using Luau and Rojo. The work focuses on mobile frame-rate budgets, server-side moderation, and usability testing for online religious education classes.
+Building an interactive 3D virtual campus for Universitas Muhammadiyah Prof. DR. HAMKA in Roblox Studio using Luau and Rojo, alongside its public community portal at [uhamkaroblox.my.id](https://uhamkaroblox.my.id). The work focuses on mobile frame-rate budgets, server-side moderation, and usability testing for online religious education classes.
 
 ### Selected work
 
@@ -26,14 +26,14 @@ Building an interactive 3D virtual campus for Universitas Muhammadiyah Prof. DR.
 
 | Repository | What it does | Stack |
 | :--- | :--- | :--- |
+| [uhamka-roblox-web](https://github.com/Firdaus-Firmansyah/uhamka-roblox-web) | Community web portal ([uhamkaroblox.my.id](https://uhamkaroblox.my.id)) with interactive 3D avatars, talk schedules, and campus gallery for Roblox UHAMKA. | Next.js, Three.js, TS |
 | [MedCrypt-Vault](https://github.com/Firdaus-Firmansyah/MedCrypt-Vault) | Medical EHR compression and frequency-domain steganography workstation. | TypeScript |
 | [dscuhamka/dsc-uhamka-redesign](https://github.com/dscuhamka/dsc-uhamka-redesign) | Community web platform redesign for DSC UHAMKA built with Next.js 15. | TypeScript, Next.js |
-| [personal-finance-tracker](https://github.com/Firdaus-Firmansyah/personal-finance-tracker) | Personal income and expense tracker styled in 3D Claymorphism with localStorage sync. | HTML, CSS, JS |
 
 ### Tools
 
 - **Interface:** Figma, Framer, HTML, CSS
-- **Web:** TypeScript, JavaScript, React
+- **Web:** TypeScript, JavaScript, React, Next.js, Three.js
 - **3D and vision:** Luau, Roblox Studio, Rojo, Python, OpenCV, MediaPipe
 
 ### GitHub activity
@@ -56,4 +56,4 @@ Building an interactive 3D virtual campus for Universitas Muhammadiyah Prof. DR.
 
 ---
 
-[dauss.framer.ai](https://dauss.framer.ai) · [LinkedIn](https://www.linkedin.com/in/firdaus-firmansyah-2027352a1) · [Instagram](https://www.instagram.com/daussfh/) · [work.firdausfirmansyah@gmail.com](mailto:work.firdausfirmansyah@gmail.com)
+[dauss.framer.ai](https://dauss.framer.ai) · [uhamkaroblox.my.id](https://uhamkaroblox.my.id) · [LinkedIn](https://www.linkedin.com/in/firdaus-firmansyah-2027352a1) · [Instagram](https://www.instagram.com/daussfh/) · [work.firdausfirmansyah@gmail.com](mailto:work.firdausfirmansyah@gmail.com)
