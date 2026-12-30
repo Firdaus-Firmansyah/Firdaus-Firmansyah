@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" fill="none" role="img" aria-label="Firdaus Firmansyah, Informatics Engineering student at UHAMKA focusing on UI/UX design, front-end web, and Roblox Luau">
+  <title>Firdaus Firmansyah</title>
+  <defs>
+    <clipPath id="mastClip_light">
+      <rect x="0" y="0" width="860" height="260" rx="8"/>
+    </clipPath>
+    <clipPath id="tickerClip_light">
+      <rect x="1" y="216" width="858" height="43"/>
+    </clipPath>
+  </defs>
+  <style>
+    .ticker-track {
+      animation: scrollLeft 24s linear infinite;
+    }
+    @keyframes scrollLeft {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-486px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ticker-track { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#mastClip_light)">
+    <rect x="0" y="0" width="860" height="260" fill="#F7F7F5"/>
+
+    <!-- Oversized muted watermark echoing dauss.framer.ai hero letters -->
+    <text x="876" y="196" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="172" font-weight="800" letter-spacing="-6" fill="#141414" fill-opacity="0.045">FIRDAUS</text>
+
+    <!-- Primary typographic lockup: clean sans + bold italic serif from dauss.framer.ai -->
+    <text x="36" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" font-weight="400" letter-spacing="-0.6" fill="#141414">Hi, I'm <tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-style="italic" font-size="41" letter-spacing="-0.4">Firdaus Firmansyah</tspan></text>
+
+    <!-- Concise factual bio, zero buzzwords, zero em dashes -->
+    <text x="36" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#4A4A48">Final-year Informatics Engineering student at UHAMKA, Jakarta.</text>
+    <text x="36" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#4A4A48">UI/UX design in Figma and Framer, front-end web apps, and a 3D campus in Roblox Luau.</text>
+
+    <!-- Single Vermilion CTA button (WCAG AA verified contrast) + quiet handle -->
+    <rect x="36" y="166" width="166" height="34" rx="6" fill="#C83600"/>
+    <text x="119" y="187.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Visit dauss.framer.ai</text>
+    <text x="218" y="187.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#595956">@Firdaus-Firmansyah  ·  South Jakarta, Indonesia</text>
+
+    <!-- Bottom editorial ticker strip (looping motion requested by user, reduced-motion safe) -->
+    <line x1="0" y1="216" x2="860" y2="216" stroke="#E0E0DC" stroke-width="1"/>
+    <g clip-path="url(#tickerClip_light)">
+      <g class="ticker-track">
+        <text x="24" y="242" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.4" fill="#595956">UI/UX Design  ·  Front-End Web  ·  Roblox Luau  ·  Computer Vision  ·  Jakarta  ·  UI/UX Design  ·  Front-End Web  ·  Roblox Luau  ·  Computer Vision  ·  Jakarta  ·  UI/UX Design  ·  Front-End Web  ·  Roblox Luau  ·  Computer Vision  ·  Jakarta  ·  UI/UX Design  ·  Front-End Web  ·  Roblox Luau  ·  Computer Vision  ·  Jakarta  ·  </text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="259" rx="8" stroke="#E0E0DC" stroke-width="1"/>
+</svg>
